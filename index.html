@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K5Deck – Quansheng UV-K5 auslesen</title>
+<meta name="description" content="Quansheng UV-K5 im Browser auslesen: Firmware, Kanäle, Kalibrierdaten sichern. Nur lesen, nichts wird am Gerät verändert.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="top">
+  <h1><span class="mark" aria-hidden="true"></span><span class="name">K5<b>Deck</b></span></h1>
+  <p class="state" id="state" role="status">Nicht verbunden</p>
+  <span class="spacer"></span>
+  <button class="btn ghost" id="demo" type="button">Demo ansehen</button>
+  <button class="btn primary" id="read" type="button">Funkgerät auslesen</button>
+</header>
+<main id="inhalt" tabindex="-1"></main>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
